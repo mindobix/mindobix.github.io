@@ -1,13 +1,13 @@
 {
-  "lastUpdated": "2026-12-01",
+  "lastUpdated": "2026-12-02",
   "repos": {
     "CCKotlinNetworking": {
-      "total": 314,
-      "uniques": 180
+      "total": 315,
+      "uniques": 181
     },
     "CCKotlinAPICache": {
-      "total": 95,
-      "uniques": 88
+      "total": 96,
+      "uniques": 89
     },
     "CCKotlinFeatureConfig": {
       "total": 69,
@@ -42,8 +42,8 @@
       "uniques": 53
     },
     "sam-framework": {
-      "total": 235,
-      "uniques": 203
+      "total": 236,
+      "uniques": 204
     },
     "MyCareerPulse": {
       "total": 61,
@@ -54,12 +54,12 @@
       "uniques": 147
     },
     "local-billpay-tracker": {
-      "total": 99,
-      "uniques": 85
+      "total": 147,
+      "uniques": 109
     },
     "local-filesync": {
-      "total": 208,
-      "uniques": 125
+      "total": 209,
+      "uniques": 126
     },
     "local-habit-calendar": {
       "total": 54,
@@ -78,8 +78,8 @@
       "uniques": 44
     },
     "local-trading-journal": {
-      "total": 748,
-      "uniques": 405
+      "total": 749,
+      "uniques": 406
     },
     "local-vibecoding-appideas": {
       "total": 613,
@@ -90,8 +90,8 @@
       "uniques": 62
     },
     "medreview": {
-      "total": 286,
-      "uniques": 166
+      "total": 287,
+      "uniques": 167
     },
     "myfamilytree": {
       "total": 63,
