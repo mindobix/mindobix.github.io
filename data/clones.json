@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-05",
+  "lastUpdated": "2026-12-06",
   "repos": {
     "CCKotlinNetworking": {
       "total": 316,
@@ -54,8 +54,8 @@
       "uniques": 150
     },
     "local-billpay-tracker": {
-      "total": 154,
-      "uniques": 115
+      "total": 155,
+      "uniques": 116
     },
     "local-filesync": {
       "total": 211,
@@ -86,16 +86,16 @@
       "uniques": 255
     },
     "local-weekly-options-trade-plan": {
-      "total": 69,
-      "uniques": 63
+      "total": 70,
+      "uniques": 64
     },
     "medreview": {
       "total": 288,
       "uniques": 168
     },
     "myfamilytree": {
-      "total": 64,
-      "uniques": 61
+      "total": 65,
+      "uniques": 62
     },
     "dailywealth": {
       "total": 714,
