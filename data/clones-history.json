@@ -971,6 +971,14 @@
     "2026-12-09": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-12-10": {
+      "count": 1,
+      "uniques": 1
+    },
+    "2026-12-11": {
+      "count": 1,
+      "uniques": 1
     }
   },
   "CCKotlinAPICache": {
@@ -1943,6 +1951,14 @@
       "uniques": 1
     },
     "2026-12-09": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-10": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-11": {
       "count": 0,
       "uniques": 0
     }
@@ -2919,6 +2935,14 @@
     "2026-12-09": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-12-10": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-11": {
+      "count": 1,
+      "uniques": 1
     }
   },
   "CCKotlinLibsDemoApp": {
@@ -3883,6 +3907,14 @@
       "uniques": 1
     },
     "2026-12-09": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-10": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-11": {
       "count": 0,
       "uniques": 0
     }
@@ -4859,6 +4891,14 @@
     "2026-12-09": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-12-10": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-11": {
+      "count": 0,
+      "uniques": 0
     }
   },
   "CCSwiftAPICache": {
@@ -5833,6 +5873,14 @@
     "2026-12-09": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-12-10": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-11": {
+      "count": 0,
+      "uniques": 0
     }
   },
   "CCSwiftFeatureConfig": {
@@ -6799,6 +6847,14 @@
     "2026-12-09": {
       "count": 1,
       "uniques": 1
+    },
+    "2026-12-10": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-11": {
+      "count": 0,
+      "uniques": 0
     }
   },
   "CCSwiftLibsDemoApp": {
@@ -7765,6 +7821,14 @@
     "2026-12-09": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-12-10": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-11": {
+      "count": 1,
+      "uniques": 1
     }
   },
   "cc-api-framework": {
@@ -8739,6 +8803,14 @@
     "2026-12-09": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-12-10": {
+      "count": 1,
+      "uniques": 1
+    },
+    "2026-12-11": {
+      "count": 0,
+      "uniques": 0
     }
   },
   "cc-apis-demo-monorepo": {
@@ -9703,6 +9775,14 @@
       "uniques": 1
     },
     "2026-12-09": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-10": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-11": {
       "count": 0,
       "uniques": 0
     }
@@ -10679,6 +10759,14 @@
     "2026-12-09": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-12-10": {
+      "count": 2,
+      "uniques": 2
+    },
+    "2026-12-11": {
+      "count": 1,
+      "uniques": 1
     }
   },
   "MyCareerPulse": {
@@ -11645,6 +11733,14 @@
     "2026-12-09": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-12-10": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-11": {
+      "count": 1,
+      "uniques": 1
     }
   },
   "local-api-web-proxy": {
@@ -12619,6 +12715,14 @@
     "2026-12-09": {
       "count": 1,
       "uniques": 1
+    },
+    "2026-12-10": {
+      "count": 1,
+      "uniques": 1
+    },
+    "2026-12-11": {
+      "count": 0,
+      "uniques": 0
     }
   },
   "local-billpay-tracker": {
@@ -13585,6 +13689,14 @@
     "2026-12-09": {
       "count": 1,
       "uniques": 1
+    },
+    "2026-12-10": {
+      "count": 1,
+      "uniques": 1
+    },
+    "2026-12-11": {
+      "count": 0,
+      "uniques": 0
     }
   },
   "local-filesync": {
@@ -14559,6 +14671,14 @@
     "2026-12-09": {
       "count": 1,
       "uniques": 1
+    },
+    "2026-12-10": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-11": {
+      "count": 0,
+      "uniques": 0
     }
   },
   "local-habit-calendar": {
@@ -15525,6 +15645,14 @@
     "2026-12-09": {
       "count": 2,
       "uniques": 2
+    },
+    "2026-12-10": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-11": {
+      "count": 0,
+      "uniques": 0
     }
   },
   "local-keywords-files-finder": {
@@ -16499,6 +16627,14 @@
     "2026-12-09": {
       "count": 2,
       "uniques": 2
+    },
+    "2026-12-10": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-11": {
+      "count": 0,
+      "uniques": 0
     }
   },
   "local-recipebook": {
@@ -17473,6 +17609,14 @@
     "2026-12-09": {
       "count": 2,
       "uniques": 2
+    },
+    "2026-12-10": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-11": {
+      "count": 0,
+      "uniques": 0
     }
   },
   "local-shareanyjson": {
@@ -18443,6 +18587,14 @@
     "2026-12-09": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-12-10": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-11": {
+      "count": 1,
+      "uniques": 1
     }
   },
   "local-trading-journal": {
@@ -19417,6 +19569,14 @@
     "2026-12-09": {
       "count": 3,
       "uniques": 1
+    },
+    "2026-12-10": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-11": {
+      "count": 0,
+      "uniques": 0
     }
   },
   "local-vibecoding-appideas": {
@@ -20391,6 +20551,14 @@
     "2026-12-09": {
       "count": 1,
       "uniques": 1
+    },
+    "2026-12-10": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-11": {
+      "count": 0,
+      "uniques": 0
     }
   },
   "local-weekly-options-trade-plan": {
@@ -21365,6 +21533,14 @@
     "2026-12-09": {
       "count": 1,
       "uniques": 1
+    },
+    "2026-12-10": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-11": {
+      "count": 0,
+      "uniques": 0
     }
   },
   "medreview": {
@@ -22337,6 +22513,14 @@
       "uniques": 0
     },
     "2026-12-09": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-10": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-11": {
       "count": 0,
       "uniques": 0
     }
@@ -23313,6 +23497,14 @@
     "2026-12-09": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-12-10": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-11": {
+      "count": 0,
+      "uniques": 0
     }
   },
   "dailywealth": {
@@ -24285,6 +24477,14 @@
       "uniques": 2
     },
     "2026-12-09": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-10": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-11": {
       "count": 0,
       "uniques": 0
     }
