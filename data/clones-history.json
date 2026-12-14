@@ -979,6 +979,14 @@
     "2026-12-11": {
       "count": 1,
       "uniques": 1
+    },
+    "2026-12-12": {
+      "count": 1,
+      "uniques": 1
+    },
+    "2026-12-13": {
+      "count": 0,
+      "uniques": 0
     }
   },
   "CCKotlinAPICache": {
@@ -1959,6 +1967,14 @@
       "uniques": 0
     },
     "2026-12-11": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-12": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-13": {
       "count": 0,
       "uniques": 0
     }
@@ -2943,6 +2959,14 @@
     "2026-12-11": {
       "count": 1,
       "uniques": 1
+    },
+    "2026-12-12": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-13": {
+      "count": 0,
+      "uniques": 0
     }
   },
   "CCKotlinLibsDemoApp": {
@@ -3917,6 +3941,14 @@
     "2026-12-11": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-12-12": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-13": {
+      "count": 1,
+      "uniques": 1
     }
   },
   "CCSwiftNetworking": {
@@ -4899,6 +4931,14 @@
     "2026-12-11": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-12-12": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-13": {
+      "count": 1,
+      "uniques": 1
     }
   },
   "CCSwiftAPICache": {
@@ -6855,6 +6895,14 @@
     "2026-12-11": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-12-12": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-13": {
+      "count": 0,
+      "uniques": 0
     }
   },
   "CCSwiftLibsDemoApp": {
@@ -7829,6 +7877,14 @@
     "2026-12-11": {
       "count": 1,
       "uniques": 1
+    },
+    "2026-12-12": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-13": {
+      "count": 0,
+      "uniques": 0
     }
   },
   "cc-api-framework": {
@@ -8811,6 +8867,14 @@
     "2026-12-11": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-12-12": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-13": {
+      "count": 0,
+      "uniques": 0
     }
   },
   "cc-apis-demo-monorepo": {
@@ -9783,6 +9847,14 @@
       "uniques": 0
     },
     "2026-12-11": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-12": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-13": {
       "count": 0,
       "uniques": 0
     }
@@ -10767,6 +10839,14 @@
     "2026-12-11": {
       "count": 1,
       "uniques": 1
+    },
+    "2026-12-12": {
+      "count": 2,
+      "uniques": 2
+    },
+    "2026-12-13": {
+      "count": 0,
+      "uniques": 0
     }
   },
   "MyCareerPulse": {
@@ -11741,6 +11821,14 @@
     "2026-12-11": {
       "count": 1,
       "uniques": 1
+    },
+    "2026-12-12": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-13": {
+      "count": 0,
+      "uniques": 0
     }
   },
   "local-api-web-proxy": {
@@ -13697,6 +13785,14 @@
     "2026-12-11": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-12-12": {
+      "count": 1,
+      "uniques": 1
+    },
+    "2026-12-13": {
+      "count": 0,
+      "uniques": 0
     }
   },
   "local-filesync": {
@@ -14679,6 +14775,14 @@
     "2026-12-11": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-12-12": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-13": {
+      "count": 0,
+      "uniques": 0
     }
   },
   "local-habit-calendar": {
@@ -15651,6 +15755,14 @@
       "uniques": 0
     },
     "2026-12-11": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-12": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-13": {
       "count": 0,
       "uniques": 0
     }
@@ -16635,6 +16747,14 @@
     "2026-12-11": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-12-12": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-13": {
+      "count": 1,
+      "uniques": 1
     }
   },
   "local-recipebook": {
@@ -17617,6 +17737,14 @@
     "2026-12-11": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-12-12": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-13": {
+      "count": 0,
+      "uniques": 0
     }
   },
   "local-shareanyjson": {
@@ -18595,6 +18723,14 @@
     "2026-12-11": {
       "count": 1,
       "uniques": 1
+    },
+    "2026-12-12": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-13": {
+      "count": 0,
+      "uniques": 0
     }
   },
   "local-trading-journal": {
@@ -19577,6 +19713,14 @@
     "2026-12-11": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-12-12": {
+      "count": 1,
+      "uniques": 1
+    },
+    "2026-12-13": {
+      "count": 4,
+      "uniques": 4
     }
   },
   "local-vibecoding-appideas": {
@@ -20559,6 +20703,14 @@
     "2026-12-11": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-12-12": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-13": {
+      "count": 1,
+      "uniques": 1
     }
   },
   "local-weekly-options-trade-plan": {
@@ -21539,6 +21691,14 @@
       "uniques": 0
     },
     "2026-12-11": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-12": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-13": {
       "count": 0,
       "uniques": 0
     }
@@ -22523,6 +22683,14 @@
     "2026-12-11": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-12-12": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-13": {
+      "count": 0,
+      "uniques": 0
     }
   },
   "myfamilytree": {
@@ -23505,6 +23673,14 @@
     "2026-12-11": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-12-12": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-13": {
+      "count": 0,
+      "uniques": 0
     }
   },
   "dailywealth": {
@@ -24485,6 +24661,14 @@
       "uniques": 0
     },
     "2026-12-11": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-12": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-13": {
       "count": 0,
       "uniques": 0
     }
