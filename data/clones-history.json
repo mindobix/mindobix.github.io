@@ -1031,6 +1031,10 @@
     "2026-12-24": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-12-25": {
+      "count": 1,
+      "uniques": 1
     }
   },
   "CCKotlinAPICache": {
@@ -2063,6 +2067,10 @@
       "uniques": 0
     },
     "2026-12-24": {
+      "count": 1,
+      "uniques": 1
+    },
+    "2026-12-25": {
       "count": 1,
       "uniques": 1
     }
@@ -3099,6 +3107,10 @@
     "2026-12-24": {
       "count": 1,
       "uniques": 1
+    },
+    "2026-12-25": {
+      "count": 1,
+      "uniques": 1
     }
   },
   "CCKotlinLibsDemoApp": {
@@ -4123,6 +4135,10 @@
       "uniques": 0
     },
     "2026-12-24": {
+      "count": 1,
+      "uniques": 1
+    },
+    "2026-12-25": {
       "count": 1,
       "uniques": 1
     }
@@ -5159,6 +5175,10 @@
     "2026-12-24": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-12-25": {
+      "count": 0,
+      "uniques": 0
     }
   },
   "CCSwiftAPICache": {
@@ -6193,6 +6213,10 @@
     "2026-12-24": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-12-25": {
+      "count": 1,
+      "uniques": 1
     }
   },
   "CCSwiftFeatureConfig": {
@@ -7217,6 +7241,10 @@
       "uniques": 0
     },
     "2026-12-24": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-25": {
       "count": 0,
       "uniques": 0
     }
@@ -8245,6 +8273,10 @@
     "2026-12-24": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-12-25": {
+      "count": 1,
+      "uniques": 1
     }
   },
   "cc-api-framework": {
@@ -9279,6 +9311,10 @@
     "2026-12-24": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-12-25": {
+      "count": 0,
+      "uniques": 0
     }
   },
   "cc-apis-demo-monorepo": {
@@ -10305,6 +10341,10 @@
     "2026-12-24": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-12-25": {
+      "count": 1,
+      "uniques": 1
     }
   },
   "sam-framework": {
@@ -11339,6 +11379,10 @@
     "2026-12-24": {
       "count": 1,
       "uniques": 1
+    },
+    "2026-12-25": {
+      "count": 1,
+      "uniques": 1
     }
   },
   "MyCareerPulse": {
@@ -12363,6 +12407,10 @@
       "uniques": 0
     },
     "2026-12-24": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-25": {
       "count": 0,
       "uniques": 0
     }
@@ -13399,6 +13447,10 @@
     "2026-12-24": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-12-25": {
+      "count": 2,
+      "uniques": 2
     }
   },
   "local-billpay-tracker": {
@@ -14425,6 +14477,10 @@
     "2026-12-24": {
       "count": 1,
       "uniques": 1
+    },
+    "2026-12-25": {
+      "count": 0,
+      "uniques": 0
     }
   },
   "local-filesync": {
@@ -15459,6 +15515,10 @@
     "2026-12-24": {
       "count": 1,
       "uniques": 1
+    },
+    "2026-12-25": {
+      "count": 0,
+      "uniques": 0
     }
   },
   "local-habit-calendar": {
@@ -16483,6 +16543,10 @@
       "uniques": 0
     },
     "2026-12-24": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-25": {
       "count": 0,
       "uniques": 0
     }
@@ -17519,6 +17583,10 @@
     "2026-12-24": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-12-25": {
+      "count": 1,
+      "uniques": 1
     }
   },
   "local-recipebook": {
@@ -18553,6 +18621,10 @@
     "2026-12-24": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-12-25": {
+      "count": 0,
+      "uniques": 0
     }
   },
   "local-shareanyjson": {
@@ -19581,6 +19653,10 @@
       "uniques": 0
     },
     "2026-12-24": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-25": {
       "count": 0,
       "uniques": 0
     }
@@ -20617,6 +20693,10 @@
     "2026-12-24": {
       "count": 2,
       "uniques": 2
+    },
+    "2026-12-25": {
+      "count": 2,
+      "uniques": 2
     }
   },
   "local-vibecoding-appideas": {
@@ -21651,6 +21731,10 @@
     "2026-12-24": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-12-25": {
+      "count": 1,
+      "uniques": 1
     }
   },
   "local-weekly-options-trade-plan": {
@@ -22685,6 +22769,10 @@
     "2026-12-24": {
       "count": 1,
       "uniques": 1
+    },
+    "2026-12-25": {
+      "count": 0,
+      "uniques": 0
     }
   },
   "medreview": {
@@ -23719,6 +23807,10 @@
     "2026-12-24": {
       "count": 1,
       "uniques": 1
+    },
+    "2026-12-25": {
+      "count": 0,
+      "uniques": 0
     }
   },
   "myfamilytree": {
@@ -24753,6 +24845,10 @@
     "2026-12-24": {
       "count": 2,
       "uniques": 2
+    },
+    "2026-12-25": {
+      "count": 0,
+      "uniques": 0
     }
   },
   "dailywealth": {
@@ -25787,6 +25883,10 @@
     "2026-12-24": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-12-25": {
+      "count": 1,
+      "uniques": 1
     }
   }
 }
